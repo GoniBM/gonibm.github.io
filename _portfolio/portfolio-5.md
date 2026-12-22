@@ -2,7 +2,7 @@
 title: "Machine Shop Course"
 excerpt: "A phone stand machined on the lathe and mill in UBC's student machine shop course."
 collection: portfolio
-order: 5
+order: 6
 teaser: cadofmachshop.jpg
 teaser_fit: contain
 tools: [Lathe, Mill, Waterjet]

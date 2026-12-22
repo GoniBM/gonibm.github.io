@@ -2,7 +2,7 @@
 title: "Baja Frame Tubes"
 excerpt: "Four rear frame tubes, designed, coped, and fitted by hand for the UBC Baja car."
 collection: portfolio
-order: 4
+order: 5
 teaser: nicecope.jpg
 tools: [SolidWorks, Tube coping, Hand fitting]
 ---
