@@ -1,14 +1,8 @@
 ---
 layout: archive
-title: "Portfolio"
+title: "Projects"
 permalink: /portfolio/
 author_profile: true
 ---
 
-{% include base_path %}
-
-{% assign projects = site.portfolio | sort: "order" %}
-{% for post in projects %}
-  {% include archive-single.html %}
-{% endfor %}
-
+{% include project-grid.html %}

@@ -1,46 +1,38 @@
 ---
 title: "Machine Shop Course"
-excerpt: 'Building an autonomous robot for a pet rescue competition<br/><img src="/images/cadofMachshop.png" width="600">'
+excerpt: "A phone stand machined on the lathe and mill in UBC's student machine shop course."
 collection: portfolio
-order: 3
+order: 5
+teaser: cadofmachshop.jpg
+teaser_fit: contain
+tools: [Lathe, Mill, Waterjet]
 ---
 
-
 ## Overview
-I finished the PHAS_V Student Machine Shop course at the University of British Columbia. There, I gained hands-on experience in safe shop practices and basic machining techniques. I worked a lot with measurement and drawing, hand tools, drill presses, lathes, and milling machines. I learned processes like facing, turning, threading, drilling, and edge finding. In a multi-stage project, I used these skills to plan and make a functional part. This helped me develop practical skills in machining strategies, tool selection, and workshop safety.
 
-## What I learned
-- **Analyzing Engineering Drawings**
-- **Turning Parts on Lathe:**  
-- **End milling and ball milling**
-- **Using Edge Finders**
-- **Drilling and tapping holes** 
-- **Using Dies to create external threads** 
+I completed the PHAS_V Student Machine Shop course at the University of British Columbia. It covered safe shop practice, measurement, engineering drawings, hand tools, drill presses, lathes, and milling machines. I used these skills to plan and make a phone stand in a multi-stage project.
 
+{% include figure.html src="cadofmachshop.jpg" caption="Phone stand CAD" %}
 
-## Some Parts
-Turning brass on the lathe. Using a die to create external threads for a bolt. Used a tap to create the internal threads on the nuts: 
-<div align="center"> 
- <img src='/images/Lathed.jpeg'>
+## What I Learned
+
+- Reading engineering drawings
+- Turning, facing, and threading on the lathe
+- End milling and ball milling
+- Using edge finders
+- Drilling and tapping holes
+- Cutting external threads with dies
+
+## Parts
+
+I turned the brass bolts on the lathe and cut their external threads with a die. The nuts were threaded with a tap.
+
+The aluminum collar was turned on the lathe and attached to a plate that was waterjet cut and milled. The phone rests against the plate, and the collar goes over the bolt that joins the two sides. The small aluminum foot that holds the phone was milled and drilled.
+
+<div class="figure-row">
+{% include figure.html src="lathed.jpg" caption="Brass bolts and nuts" %}
+{% include figure.html src="wl.jpg" caption="Plate and collar" %}
+{% include figure.html src="foot.jpg" caption="Milled foot" %}
 </div>
 
-Lathed aluminum collar attached to a waterjet and a milled plate. The phone rests against the plate, and the collar goes over the bolt that attaches both sides: 
-<div align="center"> 
- <img src='/images/WL.jpeg'>
-</div>
-
-Milled and drilled aluminum foot for holding the phone
-
-<div align="center"> 
- <img src='/images/Foot.jpeg'>
-</div>
-
-Almost complete phone stand (to be updated): 
-
-<div align="center"> 
- <img src='/images/almostB.jpeg'>
-</div>
-
-
-
-
+{% include figure.html src="almostb.jpg" caption="Phone stand, nearly complete" %}

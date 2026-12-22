@@ -1,0 +1,15 @@
+{% assign projects = site.portfolio | sort: "order" %}
+<div class="project-grid">
+{% for project in projects %}
+  <a class="project-card" href="{{ project.url }}">
+    <div class="project-card__image{% if project.teaser_fit == 'contain' %} project-card__image--contain{% endif %}">
+      {% if project.teaser %}<img src="/images/web/{{ project.teaser }}" alt="">{% else %}<span>Photos coming soon</span>{% endif %}
+    </div>
+    <div class="project-card__body">
+      <h3 class="project-card__title">{{ project.title }}</h3>
+      <p class="project-card__summary">{{ project.excerpt | strip_html }}</p>
+      {% if project.tools %}<ul class="project-card__tools">{% for tool in project.tools %}<li>{{ tool }}</li>{% endfor %}</ul>{% endif %}
+    </div>
+  </a>
+{% endfor %}
+</div>

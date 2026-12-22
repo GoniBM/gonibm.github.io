@@ -1,49 +1,59 @@
 ---
-title: "BAJA Frame Tubes"
-excerpt: "Designing and fabricating frame tubes for the UBC BAJA design team<br/><img src='/images/NiceCope.jpeg'>"
+title: "Baja Frame Tubes"
+excerpt: "Four rear frame tubes, designed, coped, and fitted by hand for the UBC Baja car."
 collection: portfolio
-order: 2
+order: 4
+teaser: nicecope.jpg
+tools: [SolidWorks, Tube coping, Hand fitting]
 ---
 
 ## Overview
 
-Designed and manufactured four rear frame tubes for the University of British Columbia BAJA SAE design team. The main frame was made out of house, but rule violations the original frame designers made required additional tubes to be added in-house, which our team has not done before. 
----
+I designed and made four rear frame tubes for the UBC Baja SAE car. The main frame was built out of house, but it needed extra tubes to comply with the rules. We added them in-house, which our team had not done before.
+
 ## Design
 
-Starting from the SAE BAJA rulebook requirements and practical manufacturing constraints, I built a 3D sketch defining the tube geometry. From there, weldments were generated, and members trimmed so the copes would mate cleanly.
+I started from the Baja SAE rules and what we could realistically manufacture, and built a 3D sketch of the tube geometry. From there I generated weldments and trimmed the members so the copes would mate cleanly.
 
-<br/><img src='/images/RearTubesSketch.png'>
-<br/><img src='/images/RearTubesWeldments.png'>
-<br/><img src='/images/Rear.png'>
----
+<div class="figure-row">
+{% include figure.html src="reartubessketch.jpg" caption="3D sketch" %}
+{% include figure.html src="reartubesweldments.jpg" caption="New tubes as weldments" %}
+</div>
 
-## Cope Templates
+{% include figure.html src="rear.jpg" caption="Trimmed rear tubes" %}
 
-The welders specified that the inside surface of the coped tube must contact the outside of the mating tube. To achieve this:
+## Coping Templates
 
-1. Offset the inner intersection surface outward by the wall thickness — this defines the material to be removed.
-2. Add a slit along the outside of the tube, perpendicular to its axis.
-3. Flatten the surface to produce a 2D cut template.
+The welders specified that the inside surface of the coped tube must touch the outside of the mating tube. To achieve this, I:
 
-<br/><img src='/images/surfaceOffTrim.png'>
-<br/><img src='/images/surfaceFlatten.png'>
+1. Offset the inner intersection surface outward by the wall thickness, which defines the material to remove.
+2. Added a slit along the outside of the tube, perpendicular to its axis.
+3. Flattened the surface to get a 2D cut template.
 
-Templates were printed 1:1. A reference dimension was included on each drawing to verify scale, and the SolidWorks print ratio was adjusted until the output matched. The slit location is marked on each template as a top/bottom reference line. This keeps both copies on a tube aligned with each other, which is critical for fit-up.
+<div class="figure-row">
+{% include figure.html src="surfaceofftrim.jpg" caption="Offset and trimmed surface" %}
+{% include figure.html src="surfaceflatten.jpg" caption="Flattened template" %}
+</div>
 
-<br/><img src='/images/templateEx.png'>
----
+I printed the templates at 1:1. Each drawing includes a reference dimension to verify the scale, and I adjusted the SolidWorks print ratio until the output matched. The slit is marked on each template as a top or bottom reference line. This keeps the copes on both ends of a tube aligned with each other, which is critical for fit-up.
+
+{% include figure.html src="templateex.jpg" caption="Printable templates with a reference dimension" %}
 
 ## Fabrication
 
-Centerlines were scribed along each tube using flat square stock as a reference. Templates were aligned to this centerline and spaced using a SolidWorks measurement taken between template positions.
+I scribed a centerline along each tube using flat square stock as a reference. I then lined the templates up with the centerline and spaced them using a measurement from SolidWorks.
 
-<br/><img src='/images/measure.jpeg'>
+{% include figure.html src="measure.jpg" caption="Measuring the distance between templates" %}
 
-Tubes were rough-cut with an angle grinder, then refined with a Dremel and air tool nearer to the template lines. From there, it was iterative fitting and adjustment until everything seated properly. Ofcousrse there was also the work of thoroughly cleaning the tubes and surfaces with sandpaper, scotch brite, and acetone. 
+I rough-cut the tubes with an angle grinder, then refined them with a Dremel and an air tool closer to the template lines. After that it was repeated fitting and adjustment until everything seated properly. I also cleaned the tubes thoroughly with sandpaper, Scotch-Brite, and acetone.
 
-<br/><img src='/images/withPaper.jpeg'>
-<br/><img src='/images/copingMeh.jpeg'>
-<br/><img src='/images/halfFinish.jpeg'>
-<br/><img src='/images/Coped.jpeg'>
-<br/><img src='/images/NiceCope.jpeg'>
+<div class="figure-row">
+{% include figure.html src="withpaper.jpg" caption="Checking fit with the template on" %}
+{% include figure.html src="copingmeh.jpg" caption="Early fit" %}
+{% include figure.html src="coped.jpg" caption="Coped joint" %}
+</div>
+
+<div class="figure-row">
+{% include figure.html src="halffinish.jpg" caption="Fitting tubes on the car" %}
+{% include figure.html src="nicecope.jpg" caption="Tubes in place" %}
+</div>

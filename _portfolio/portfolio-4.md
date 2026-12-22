@@ -1,74 +1,54 @@
 ---
 title: "Servo Motor Controller Circuit"
-excerpt: "Self-Correcting Speed Servo Motor Circuit  <br/><img src='/images/finalBreadboard.png'>"
+excerpt: "A breadboard circuit that measures a motor's speed and corrects it automatically."
 collection: portfolio
-order: 4
+order: 6
+teaser: finalbreadboard.jpg
+tools: [Analog circuits, Digital logic, Oscilloscope]
 ---
 
-## Circuit Overview
+## Overview
 
-Below is a drawing of the complete servo motor controller circuit.
+This circuit measures a motor's speed, compares it to a setpoint, and adjusts the drive voltage to correct the difference.
 
-<img src="/images/CircuitSketchFull.jpg" alt="Full Servo Motor Circuit Sketch">
+{% include figure.html src="circuitsketchfull.jpg" caption="Complete circuit" %}
 
----
+## Speed Sensing and Clock Generation
 
-## Speed Sensing & Clock Generation
+A phototransistor and a slotted disk measure the motor speed. Each time a slit passes through the light beam it generates a pulse, creating a clock signal proportional to motor speed. The signal passes through a Schmitt inverter to reduce noise before it reaches the counter.
 
-The motor speed is measured using a phototransistor attached to a slotted disk. Each time a slit passes through the light beam, a pulse is generated, creating a clock signal proportional to motor speed.
+## Counting and Latching
 
-To reduce noise, this signal is passed through a Schmitt inverter before being used by the counter.
+The cleaned clock signal feeds two cascaded 8-bit counters, producing a 16-bit count over a fixed time window. This value represents the current motor speed. A D-latch captures the count so it can be processed while the next measurement begins.
 
----
-
-## Counting & Latching the Speed
-
-The cleaned clock signal feeds into two cascaded 8-bit counters, producing a 16-bit count over a fixed time window. This value represents the current motor speed.
-
-A D-latch captures the count so it can be processed while the next measurement begins.
-
-### Latch Circuit
-<div style="display:flex; gap:1rem; flex-wrap:wrap;">
-  <img src="/images/LatchCircuit.png" style="max-width:48%; height:auto;">
-  <img src="/images/Latch_Circuit.png" style="max-width:48%; height:auto;">
+<div class="figure-row">
+{% include figure.html src="latchcircuit.jpg" caption="Latch and reset schematic" %}
+{% include figure.html src="latch-circuit.jpg" caption="Latch and reset on the breadboard" %}
 </div>
 
----
+## Timing and Reset
 
-## Timing & Reset Control
+A reset pulse generator sends a delayed reset shortly after each latch event, so the speed is measured in discrete intervals and the count doesn't run on.
 
-To prevent continuous counting, a reset pulse generator sends a delayed reset shortly after the latch event. This ensures the speed is measured in discrete intervals.
-
-### Pulse Timing
-<div style="display:flex; gap:1rem; flex-wrap:wrap;">
-  <img src="/images/Delay_Pulse.png" style="max-width:48%; height:auto;">
-  <img src="/images/Reset_Pulse.png" style="max-width:48%; height:auto;">
+<div class="figure-row">
+{% include figure.html src="delay-pulse.jpg" caption="Delay pulse" %}
+{% include figure.html src="reset-pulse.jpg" caption="Reset pulse" %}
 </div>
-
----
 
 ## Digital-to-Analog Conversion
 
-The latched digital value is converted into an analog voltage using an R-2R ladder DAC. Each bit contributes a weighted voltage, producing a signal proportional to motor speed.
+An R-2R ladder DAC converts the latched value into an analog voltage proportional to motor speed, with each bit contributing a weighted voltage. A buffer with a high input impedance follows the DAC to prevent loading effects.
 
-A buffer follows the DAC to prevent loading effects due to its high input impedance.
-
-### DLatch → R2R → Buffer
-<div style="display:flex; gap:1rem; flex-wrap:wrap;">
-  <img src="/images/Buffer.jpg" style="max-width:32%; height:auto;">
-  <img src="/images/BBREADBOARD.jpg" style="max-width:32%; height:auto;">
+<div class="figure-row">
+{% include figure.html src="buffer.jpg" caption="D-latch, R-2R ladder, and buffer schematic" %}
+{% include figure.html src="bbreadboard.jpg" caption="The same stage on the breadboard" %}
 </div>
 
----
+## Error Amplification and Motor Drive
 
-## Error Amplification & Motor Drive
+An error amplifier compares the speed signal to a setpoint voltage, and its output adjusts the motor drive voltage to correct speed deviations. This signal drives a BJT, which amplifies the current to power the motor. A flyback diode protects against back EMF when the motor is switched off.
 
-The analog speed signal is compared to a setpoint voltage using an error amplifier. The resulting output adjusts motor drive voltage to correct speed deviations.
-
-This signal drives a BJT, amplifying current to power the motor. A flyback diode protects against back EMF when the motor is switched off.
-
-### Error Amplifier
-<div style="display:flex; gap:1rem; flex-wrap:wrap;">
-  <img src="/images/ErrorAmplifier.jpg" style="max-width:48%; height:auto;">
-  <img src="/images/Error_Amplifier.jpg" style="max-width:48%; height:auto;">
+<div class="figure-row">
+{% include figure.html src="erroramplifier.jpg" caption="Error amplifier schematic" %}
+{% include figure.html src="error-amplifier.jpg" caption="Error amplifier on the breadboard" %}
 </div>

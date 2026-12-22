@@ -1,0 +1,2 @@
+{% comment %} Usage: {% raw %}{% include figure.html src="claw.jpg" caption="Claw CAD" %}{% endraw %}
+     src is a file in /images/web/. Wrap several in <div class="figure-row"> to place them side by side. {% endcomment %}<figure class="project-figure"><a href="/images/web/{{ include.src }}"><img src="/images/web/{{ include.src }}" alt="{{ include.alt | default: include.caption | escape }}" loading="lazy"></a><figcaption>{{ include.caption }}</figcaption></figure>
