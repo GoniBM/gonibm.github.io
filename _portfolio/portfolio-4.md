@@ -2,7 +2,7 @@
 title: "Servo Motor Controller Circuit"
 excerpt: "A breadboard circuit that measures a motor's speed and corrects it automatically."
 collection: portfolio
-order: 6
+order: 7
 teaser: finalbreadboard.jpg
 tools: [Analog circuits, Digital logic, Oscilloscope]
 ---

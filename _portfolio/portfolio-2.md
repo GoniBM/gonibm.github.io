@@ -2,7 +2,7 @@
 title: "Autonomous Robot"
 excerpt: "An autonomous robot built to find and rescue stuffed pets in a robotics competition."
 collection: portfolio
-order: 2
+order: 3
 teaser: robot-1.jpg
 tools: [Onshape, C++, ESP32]
 ---

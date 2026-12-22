@@ -2,7 +2,7 @@
 title: "Baja Firewall"
 excerpt: "A sealed metal firewall and its mounts, designed and built for the UBC Baja car."
 collection: portfolio
-order: 3
+order: 4
 teaser: front.jpg
 tools: [SolidWorks, Waterjet, Sheet metal]
 ---
